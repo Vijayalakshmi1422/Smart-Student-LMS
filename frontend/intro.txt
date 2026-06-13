@@ -1,0 +1,336 @@
+PS C:\Users\DEEPTHI\OneDrive\Desktop\Smart-Student-LMS> cd frontend
+PS C:\Users\DEEPTHI\OneDrive\Desktop\Smart-Student-LMS\frontend> npm create vite@latest .
+
+> npx
+> create-vite .
+
+│
+◇  Select a framework:
+│  React
+│
+◇  Select a variant:
+│  JavaScript
+│
+◇  Install with npm and 
+│  start now?
+│  Yes
+│
+◇  Scaffolding project in C:\Users\DEEPTHI\OneDrive\Desktop\Smart-Student-LMS\frontend...
+│
+◇  Installing dependencies with npm...
+
+added 135 packages, and audited 136 packages in 31s
+
+31 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+│
+◇  Starting dev server...
+
+> frontend@0.0.0 dev
+> vite
+
+
+  VITE v8.0.16  ready in 1323 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+  ➜  press h + enter to show help
+Terminate batch job (Y/N)? y
+PS C:\Users\DEEPTHI\OneDrive\Desktop\Smart-Student-LMS\frontend> npm install
+
+up to date, audited 136 packages in 4s
+
+31 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+PS C:\Users\DEEPTHI\OneDrive\                                  > 
+PS C:\Users\DEEPTHI\OneDrive\Desktop\Smart-Student-LMS\frontend> npm install react-router-dom axios
+
+added 29 packages, and audited 165 packages in 12s
+
+38 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+PS C:\Users\DEEPTHI\OneDrive\Desktop\Smart-Student-LMS\frontend> 
+PS C:\Users\DEEPTHI\OneDrive\Desktop\Smart-Student-LMS\frontend> npm run dev
+
+> frontend@0.0.0 dev
+> vite
+
+6:55:42 pm [vite] (client) Re-optimizing dependencies because lockfile has changed
+
+  VITE v8.0.16  ready in 1066 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+  ➜  press h + enter to show help
+6:56:36 pm [vite] (client) hmr update /src/App.css
+6:56:36 pm [vite] (client) hmr update /src/App.css (x2)
+6:56:41 pm [vite] (client) hmr update /src/index.css
+7:03:46 pm [vite] (client) page reload src/main.jsx
+7:03:52 pm [vite] (client) page reload src/main.jsx (x2)
+7:03:53 pm [vite] (client) ✨ new dependencies optimized: react-router-dom
+7:03:53 pm [vite] (client) ✨ optimized dependencies changed. reloading
+7:04:07 pm [vite] (client) hmr update /src/App.jsx
+7:04:07 pm [vite] (client) page reload src/App.jsx
+7:04:11 pm [vite] (client) page reload src/App.jsx (x2)
+7:04:30 pm [vite] (client) hmr update /src/App.jsx
+7:04:38 pm [vite] (client) hmr update /src/App.jsx (x2)
+7:04:51 pm [vite] (client) hmr update /src/App.jsx (x3)
+7:08:14 pm [vite] (client) hmr update /src/App.jsx (x4)
+7:08:17 pm [vite] (client) hmr update /src/index.css
+7:08:17 pm [vite] (client) hmr update /src/App.jsx
+7:08:17 pm [vite] (client) hmr update /src/App.jsx (x2)
+7:08:17 pm [vite] (client) hmr update /src/App.css
+7:08:17 pm [vite] (client) hmr update /src/App.jsx
+7:08:17 pm [vite] (client) hmr update /src/App.jsx (x2)
+7:08:20 pm [vite] (client) hmr update /src/App.jsx (x3)
+7:08:35 pm [vite] (client) hmr update /src/App.jsx (x4)
+7:08:35 pm [vite] (client) hmr update /src/App.jsx (x5)
+7:08:36 pm [vite] (client) hmr update /src/App.jsx (x6)
+7:15:34 pm [vite] (client) hmr update /src/App.jsx (x7)
+7:15:36 pm [vite] (client) hmr update /src/App.jsx (x8)
+7:15:49 pm [vite] (client) hmr update /src/App.jsx (x9)
+7:15:51 pm [vite] (client) hmr update /src/App.jsx (x10)
+7:16:05 pm [vite] (client) hmr update /src/App.jsx (x11)
+7:16:07 pm [vite] (client) hmr update /src/App.jsx (x12)
+7:16:18 pm [vite] (client) hmr update /src/App.jsx (x13)
+7:16:19 pm [vite] (client) hmr update /src/App.jsx (x14)
+7:16:32 pm [vite] (client) hmr update /src/App.jsx (x15)
+7:16:33 pm [vite] (client) hmr update /src/App.jsx (x16)
+7:16:47 pm [vite] (client) hmr update /src/App.jsx (x17)
+7:16:48 pm [vite] (client) hmr update /src/App.jsx (x18)
+7:16:53 pm [vite] (client) hmr update /src/App.jsx (x19)
+7:16:54 pm [vite] (client) hmr update /src/App.jsx (x20)
+Terminate batch job (Y/N)? y
+PS C:\Users\DEEPTHI\OneDrive\Desktop\Smart-Student-LMS\frontend> npm install bootstrap
+
+added 2 packages, and audited 167 packages in 7s
+
+40 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+PS C:\Users\DEEPTHI\OneDrive\Desktop\Smart-Student-LMS\frontend> npm run dev
+
+> frontend@0.0.0 dev
+> vite
+
+7:18:58 pm [vite] (client) Re-optimizing dependencies because lockfile has changed
+
+  VITE v8.0.16  ready in 981 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+  ➜  press h + enter to show help
+Terminate batch job (Y/N)? y
+PS C:\Users\DEEPTHI\OneDrive\Desktop\Smart-Student-LMS\frontend> npm install bootstrap react-icons
+
+added 1 package, and audited 168 packages in 10s
+
+40 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+PS C:\Users\DEEPTHI\OneDrive\Desktop\Smart-Student-LMS\frontend> npm run dev
+
+> frontend@0.0.0 dev
+> vite
+
+7:23:48 pm [vite] (client) Re-optimizing dependencies because lockfile has changed
+
+  VITE v8.0.16  ready in 909 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+  ➜  press h + enter to show help
+7:23:53 pm [vite] (client) Pre-transform error: Failed to resolve import "./styles/app.css" from "src/main.jsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: C:/Users/DEEPTHI/OneDrive/Desktop/Smart-Student-LMS/frontend/src/main.jsx:5:7
+  3  |  import { BrowserRouter } from "react-router-dom";
+  4  |  import "bootstrap/dist/css/bootstrap.min.css";
+  5  |  import "./styles/app.css";
+     |          ^
+  6  |  import App from "./App";
+  7  |  var _jsxFileName = "C:/Users/DEEPTHI/OneDrive/Desktop/Smart-Student-LMS/frontend/src/main.jsx";
+7:23:54 pm [vite] Internal server error: Failed to resolve import "./styles/app.css" from "src/main.jsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: C:/Users/DEEPTHI/OneDrive/Desktop/Smart-Student-LMS/frontend/src/main.jsx:5:7
+  3  |  import { BrowserRouter } from "react-router-dom";
+  4  |  import "bootstrap/dist/css/bootstrap.min.css";
+  5  |  import "./styles/app.css";
+     |          ^
+  6  |  import App from "./App";
+  7  |  var _jsxFileName = "C:/Users/DEEPTHI/OneDrive/Desktop/Smart-Student-LMS/frontend/src/main.jsx";
+      at TransformPluginContext._formatLog (file:///C:/Users/DEEPTHI/OneDrive/Desktop/Smart-Student-LMS/frontend/node_modules/vite/dist/node/chunks/node.js:30602:39)
+      at TransformPluginContext.error (file:///C:/Users/DEEPTHI/OneDrive/Desktop/Smart-Student-LMS/frontend/node_modules/vite/dist/node/chunks/node.js:30599:14)
+      at normalizeUrl (file:///C:/Users/DEEPTHI/OneDrive/Desktop/Smart-Student-LMS/frontend/node_modules/vite/dist/node/chunks/node.js:27842:18)
+      at async file:///C:/Users/DEEPTHI/OneDrive/Desktop/Smart-Student-LMS/frontend/node_modules/vite/dist/node/chunks/node.js:27905:30
+      at async Promise.all (index 4)
+      at async TransformPluginContext.transform (file:///C:/Users/DEEPTHI/OneDrive/Desktop/Smart-Student-LMS/frontend/node_modules/vite/dist/node/chunks/node.js:27873:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/DEEPTHI/OneDrive/Desktop/Smart-Student-LMS/frontend/node_modules/vite/dist/node/chunks/node.js:30387:14)
+      at async loadAndTransform (file:///C:/Users/DEEPTHI/OneDrive/Desktop/Smart-Student-LMS/frontend/node_modules/vite/dist/node/chunks/node.js:24646:26)
+      at async viteTransformMiddleware (file:///C:/Users/DEEPTHI/OneDrive/Desktop/Smart-Student-LMS/frontend/node_modules/vite/dist/node/chunks/node.js:24440:20)
+7:24:33 pm [vite] (client) page reload src/main.jsx
+7:24:35 pm [vite] (client) Pre-transform error: Failed to resolve import "./s/app.css" from "src/main.jsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: C:/Users/DEEPTHI/OneDrive/Desktop/Smart-Student-LMS/frontend/src/main.jsx:5:7
+  3  |  import { BrowserRouter } from "react-router-dom";
+  4  |  import "bootstrap/dist/css/bootstrap.min.css";
+  5  |  import "./s/app.css";
+     |          ^
+  6  |  import App from "./App";
+  7  |  var _jsxFileName = "C:/Users/DEEPTHI/OneDrive/Desktop/Smart-Student-LMS/frontend/src/main.jsx";
+7:24:35 pm [vite] Internal server error: Failed to resolve import "./s/app.css" from "src/main.jsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: C:/Users/DEEPTHI/OneDrive/Desktop/Smart-Student-LMS/frontend/src/main.jsx:5:7
+  3  |  import { BrowserRouter } from "react-router-dom";
+  4  |  import "bootstrap/dist/css/bootstrap.min.css";
+  5  |  import "./s/app.css";
+     |          ^
+  6  |  import App from "./App";
+  7  |  var _jsxFileName = "C:/Users/DEEPTHI/OneDrive/Desktop/Smart-Student-LMS/frontend/src/main.jsx";
+      at TransformPluginContext._formatLog (file:///C:/Users/DEEPTHI/OneDrive/Desktop/Smart-Student-LMS/frontend/node_modules/vite/dist/node/chunks/node.js:30602:39)
+      at TransformPluginContext.error (file:///C:/Users/DEEPTHI/OneDrive/Desktop/Smart-Student-LMS/frontend/node_modules/vite/dist/node/chunks/node.js:30599:14)
+      at normalizeUrl (file:///C:/Users/DEEPTHI/OneDrive/Desktop/Smart-Student-LMS/frontend/node_modules/vite/dist/node/chunks/node.js:27842:18)
+      at async file:///C:/Users/DEEPTHI/OneDrive/Desktop/Smart-Student-LMS/frontend/node_modules/vite/dist/node/chunks/node.js:27905:30
+      at async Promise.all (index 4)
+      at async TransformPluginContext.transform (file:///C:/Users/DEEPTHI/OneDrive/Desktop/Smart-Student-LMS/frontend/node_modules/vite/dist/node/chunks/node.js:27873:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/DEEPTHI/OneDrive/Desktop/Smart-Student-LMS/frontend/node_modules/vite/dist/node/chunks/node.js:30387:14)
+      at async loadAndTransform (file:///C:/Users/DEEPTHI/OneDrive/Desktop/Smart-Student-LMS/frontend/node_modules/vite/dist/node/chunks/node.js:24646:26)
+      at async viteTransformMiddleware (file:///C:/Users/DEEPTHI/OneDrive/Desktop/Smart-Student-LMS/frontend/node_modules/vite/dist/node/chunks/node.js:24440:20)
+7:26:02 pm [vite] (client) page reload src/main.jsx
+Terminate batch job (Y/N)? y
+PS C:\Users\DEEPTHI\OneDrive\Desktop\Smart-Student-LMS\frontend> npm run dev
+
+> frontend@0.0.0 dev
+> vite
+
+
+  VITE v8.0.16  ready in 706 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+  ➜  press h + enter to show help
+7:27:24 pm [vite] (client) hmr update /src/App.css
+7:27:26 pm [vite] (client) hmr update /src/App.css (x2)
+7:27:41 pm [vite] (client) hmr update /src/App.css (x3)
+7:27:43 pm [vite] (client) hmr update /src/App.css (x4)
+7:27:43 pm [vite] (client) hmr update /src/App.css (x5)
+7:27:46 pm [vite] (client) hmr update /src/App.css (x6)
+7:27:50 pm [vite] (client) hmr update /src/App.css (x7)
+7:27:51 pm [vite] (client) hmr update /src/App.css (x8)
+7:27:51 pm [vite] (client) hmr update /src/App.css (x9)
+7:27:53 pm [vite] (client) hmr update /src/App.css (x10)
+7:27:56 pm [vite] (client) hmr update /src/App.css (x11)
+7:27:57 pm [vite] (client) hmr update /src/App.css (x12)
+Terminate batch job (Y/N)? y
+PS C:\Users\DEEPTHI\OneDrive\Desktop\Smart-Student-LMS\frontend> cd src
+PS C:\Users\DEEPTHI\OneDrive\Desktop\Smart-Student-LMS\frontend\src> cd pages   
+PS C:\Users\DEEPTHI\OneDrive\Desktop\Smart-Student-LMS\frontend\src\pages> ls
+
+
+    Directory: C:\Users\DEEPTHI\OneDrive\Desktop\Smart-Student-LMS\frontend\src\pages
+
+
+Mode                 LastWriteTime         Length Name                                                              
+----                 -------------         ------ ----                                                              
+-a---l        09-06-2026     19:16            387 Assignments.jsx                                                   
+-a---l        09-06-2026     19:16            389 Courses.jsx                                                       
+-a---l        09-06-2026     19:16            903 Dashboard.jsx                                                     
+-a---l        09-06-2026     19:16            372 Jobs.jsx                                                          
+-a---l        09-06-2026     19:15           1377 Login.jsx                                                         
+-a---l        09-06-2026     19:16            418 Profile.jsx                                                       
+-a---l        09-06-2026     19:15           1827 Register.jsx                                                      
+
+
+PS C:\Users\DEEPTHI\OneDrive\Desktop\Smart-Student-LMS\frontend\src\pages> cd ..
+PS C:\Users\DEEPTHI\OneDrive\Desktop\Smart-Student-LMS\frontend\src> cd components
+PS C:\Users\DEEPTHI\OneDrive\Desktop\Smart-Student-LMS\frontend\src\components> ls
+
+
+    Directory: C:\Users\DEEPTHI\OneDrive\Desktop\Smart-Student-LMS\frontend\src\components
+
+
+Mode                 LastWriteTime         Length Name                                                              
+----                 -------------         ------ ----                                                              
+-a---l        09-06-2026     19:00              0 Navbar.jsx                                                        
+-a---l        09-06-2026     19:01              0 ProtectedRoute.jsx                                                
+-a---l        09-06-2026     19:01              0 Sidebar.jsx                                                       
+
+
+PS C:\Users\DEEPTHI\OneDrive\Desktop\Smart-Student-LMS\frontend\src\components> 
+--------------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------------
+PS C:\Users\DEEPTHI\OneDrive\Desktop\Smart-Student-LMS> cd frontend
+PS C:\Users\DEEPTHI\OneDrive\Desktop\Smart-Student-LMS\frontend> npm run dev
+
+> frontend@0.0.0 dev
+> vite
+
+Port 5173 is in use, trying another one...
+
+  VITE v8.0.16  ready in 672 ms
+
+  ➜  Local:   http://localhost:5174/
+  ➜  Network: use --host to expose
+  ➜  press h + enter to show help
+9:33:17 pm [vite] (client) hmr update /src/components/Sidebar.jsx
+9:33:35 pm [vite] (client) hmr update /src/App.css
+9:33:36 pm [vite] (client) hmr update /src/App.css (x2)
+9:33:51 pm [vite] (client) hmr update /src/App.css (x3)
+9:33:59 pm [vite] (client) hmr update /src/index.css
+9:34:01 pm [vite] (client) hmr update /src/index.css (x2)
+9:34:07 pm [vite] (client) hmr update /src/index.css (x3)
+Terminate batch job (Y/N)? y
+PS C:\Users\DEEPTHI\OneDrive\Desktop\Smart-Student-LMS\frontend> npm tun dev
+Unknown command: "tun"
+
+To see a list of supported npm commands, run:
+  npm help
+PS C:\Users\DEEPTHI\OneDrive\Desktop\Smart-Student-LMS\frontend> npm run dev
+
+> frontend@0.0.0 dev
+> vite
+
+Port 5173 is in use, trying another one...
+
+  VITE v8.0.16  ready in 479 ms
+
+  ➜  Local:   http://localhost:5174/
+  ➜  Network: use --host to expose
+  ➜  press h + enter to show help
+9:49:07 pm [vite] (client) page reload src/main.jsx
+Terminate batch job (Y/N)? y
+PS C:\Users\DEEPTHI\OneDrive\Desktop\Smart-Student-LMS\frontend> npm install axios                      
+
+up to date, audited 168 packages in 2s
+
+40 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+PS C:\Users\DEEPTHI\OneDrive\Desktop\Smart-Student-LMS\frontend> cd
+--------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------
+backend
+-------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------- 
+MongoDB Connected: 127.0.0.1
+Terminate batch job (Y/N)? y
+PS C:\Users\DEEPTHI\OneDrive\Desktop\Smart-Student-LMS\backend> npm run dev
+
+> backend@1.0.0 dev
+> nodemon server.js
+
+[nodemon] 3.1.14
+[nodemon] to restart at any time, enter `rs`
+[nodemon] watching path(s): *.*
+[nodemon] watching extensions: js,mjs,cjs,json
+[nodemon] starting `node server.js`
+◇ injected env (3) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+Server running on port 5000
